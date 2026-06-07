@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>❤️</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+#heart{
+    color:#ff3366;
+    font-family:monospace;
+    font-size:10px;
+    white-space:pre;
+    line-height:10px;
+}
+</style>
+</head>
+<body>
+
+<pre id="heart"></pre>
+
+<script>
+
+const isim = "ECE ";
+
+let output = "";
+
+for(let y=1.5;y>-1.5;y-=0.05){
+    for(let x=-1.5;x<1.5;x+=0.025){
+
+        let a=x*x+y*y-1;
+
+        if(a*a*a-x*x*y*y*y<=0){
+            output += isim;
+        }else{
+            output += " ";
+        }
+    }
+    output += "\n";
+}
+
+document.getElementById("heart").textContent=output;
+
+</script>
+
+</body>
+</html>
